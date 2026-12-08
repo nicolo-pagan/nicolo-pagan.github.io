@@ -140,6 +140,15 @@ window.SITE = {
       links: { paper: "https://doi.org/10.1038/s44168-026-00362-6" }
     },
     {
+      id: "ecir-2027",
+      year: 2027,
+      venue: "ECIR",
+      title: "From Single- to Multi-Recommender System Environments",
+      authors: "S. Jaoua, N. Pagan, A. Hannák, S. Ionescu",
+      area: "ms", methods: ["ml"], apps: ["rec"],
+      links: {}
+    },
+    {
       id: "recsys-ws-2026",
       year: 2026,
       venue: "RecSys Workshop",
@@ -298,23 +307,23 @@ window.SITE = {
       links: {}
     },
     {
-      id: "wp-linkedin-trust",
+      id: "wp-hiring-pnas",
       status: "review",
-      year: 2027,
-      venue: "ICWSM",
+      year: 2026,
+      venue: "PNAS",
+      title: "Auditing writer-model bias and self-preference when LLMs both write and screen job applications",
+      authors: "N. Pagan, M. A. Ebling, S. Ionescu, A. Hannák",
+      area: "as", methods: ["llm"], apps: ["hire"],
+      links: { paper: "https://arxiv.org/abs/2610.41866" }
+    },
+    {
+      id: "wp-linkedin-trust",
+      status: "prep",
+      year: 2026,
+      venue: "",
       title: "Perceived Trust and Transparency in AI-Altered vs. Human-Written LinkedIn Posts",
       authors: "T. C. Joos, A. Bouleimen, A. Hannák, N. Pagan",
       area: "as", methods: ["ml"], apps: ["soc"],
-      links: {}
-    },
-    {
-      id: "wp-hiring-nmi",
-      status: "prep",
-      year: 2026,
-      venue: "Nature Machine Intelligence",
-      title: "AI evaluators favor job applications written by certain AI models, independent of candidate quality",
-      authors: "N. Pagan, M. A. Ebling, S. Ionescu, A. Hannák",
-      area: "as", methods: ["llm"], apps: ["hire"],
       links: {}
     },
     {
@@ -342,6 +351,7 @@ window.SITE = {
   // Newest first. "date" is YYYY-MM or YYYY-MM-DD; items from the last ~2 months get a "New" badge.
   // type: paper | talk | role | grant. Use "link" for an external URL or "talk" to open slides on the page.
   news: [
+    { date: "2026-12", type: "paper", text: "Accepted at ECIR 2027 (IR for Good track): <em>From Single- to Multi-Recommender System Environments</em>.", link: "#publications" },
     { date: "2026-10-22", type: "talk", text: "Presented our PNAS work on the authenticity gap between AI-generated and human language at the DemDialogue panel, GenAI & Social Science Conference, New York.", talk: "2026-genai-nyc-ai-language-distinguishable" },
     { date: "2026-10", type: "paper", text: "Out in PNAS: <em>AI-generated language remains systematically distinguishable from human communication</em>.", link: "https://doi.org/10.1073/pnas.2531748123" },
     { date: "2026-10", type: "paper", text: "Two papers at COLM 2026: an audit of LLMs as content curators, and repetition effects in LLM-based social media simulations.", link: "#publications" },

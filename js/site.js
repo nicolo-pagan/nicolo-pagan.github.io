@@ -251,7 +251,7 @@
     const thumb = p.figure
       ? `<div class="pub-thumb" data-zoom="${p.figure}" data-caption="${esc(p.caption || p.title)}"><img src="${p.figure}" alt="" loading="lazy"><span class="zoom-hint">${icon("expand")}</span></div>`
       : `<div class="pub-thumb none${p.status ? " wp" : ""}"><span>${esc(label)}</span></div>`;
-    const venueTag = p.status ? `${STATUS[p.status]} · ${esc(p.venue)}` : `${esc(p.venue)} ${p.year}`;
+    const venueTag = p.status ? `${STATUS[p.status]}${p.venue ? ` · ${esc(p.venue)}` : ""}` : `${esc(p.venue)} ${p.year}`;
     return el("article", "pub", `${thumb}
       <div>
         <h4>${href ? `<a href="${href}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h4>
