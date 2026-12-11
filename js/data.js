@@ -441,7 +441,8 @@ window.SITE = {
     {
       when: "Mar – Sep 2024", role: "AI Research Scientist", org: "Giotto.AI, Lausanne (remote)",
       points: [
-        "Built classifiers for ARC task types to shrink the solution search space, and a test-time-training and candidate-filtering pipeline for abstract reasoning.",
+        "Coded white-box rules (colour, grid size, and containment) that became the team's 2025 LLM answer filter, raising accuracy from 32% to 46% on its internal benchmark.",
+        "Prototyped how to encode abstract-reasoning puzzles for an LLM.",
         "Team won a <b>gold medal in the 2024 Kaggle ARC Prize</b>."
       ]
     },
